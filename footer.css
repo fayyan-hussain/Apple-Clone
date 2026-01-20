@@ -1,0 +1,80 @@
+
+.fta{
+    background-color: rgb(29, 29, 31);
+}
+
+.footpanel1 {
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+   
+    margin-top: 50px;
+    
+    /* line-height: 1.19048;*/
+    /* font-weight: 400; */
+    /* letter-spacing: .011em;*/
+   
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+}
+
+
+.footpanel1  a{
+    color: white;
+    font-size: 40px;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+}
+
+.foot-panel2{
+    background-color: rgb(29, 29, 31);
+    color: #ffffff8f;    
+    font-size: 20px;
+    width: 75%;
+    margin: 30px 0;
+    margin-left: 10%;
+    margin-right: 10%;
+    border-bottom: 5px solid white;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; */
+
+}
+
+.foot-panel2 p {
+    background-color: rgb(29, 29, 31);
+    color: #ffffff8f;    
+    font-size: 20px;
+    margin-top: 10px;
+
+}
+
+.foot-panel3 {
+    background-color: rgb(29, 29, 31);
+    color: white;
+    /* height: 300px; */
+    display: flex;
+    justify-content: space-evenly;
+}
+ul {
+    margin-top: 25px;
+}
+
+ul p {
+    font-size: 20px;
+}
+
+ul a {
+    display: block;
+    color: #dddddd;
+    font-size: 20px;
+    margin-top: 10px;
+}

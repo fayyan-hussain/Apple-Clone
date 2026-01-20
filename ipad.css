@@ -1,0 +1,30 @@
+#ipad {
+    width: 100%;
+    /* height: 500px; */
+    background-image: linear-gradient(to bottom, rgb(171, 228, 228), rgb(254, 255, 255));
+}
+.ipd1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.iph1 {
+    color: #1d1d1f;
+    height: 100%;
+    width: 100%;
+    font-size: 48px;
+    line-height: 1.125;
+    font-weight: 600;
+    letter-spacing: -.002em;
+}
+
+.iph2{
+     color: #1d1d1f;
+    height: 100%;
+    width: 100%;
+    font-size: 30px;
+    line-height: 1.16667;
+    font-weight: 400;
+    letter-spacing: .009em;
+    margin: 2vh auto;
+}
